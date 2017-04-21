@@ -15,3 +15,5 @@ function test() {
 | --- | --- |
 | git status | List all new or modified files |
 | git diff | Show file differences that haven't been staged |
+
+[New Wiki Page](https://github.com/gityup73/learn_github/wiki/New-Wiki-Page)
